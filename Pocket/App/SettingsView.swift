@@ -54,7 +54,6 @@ private struct GeneralSettings: View {
             }
         }
         Section { LoginItemRow() }
-        Section("Updates") { UpdateRows(updater: services.updater) }
     }
 }
 

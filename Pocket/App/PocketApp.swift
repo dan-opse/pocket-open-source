@@ -25,7 +25,7 @@ final class AppDelegate: NSObject, NSApplicationDelegate {
 
     func applicationDidFinishLaunching(_ notification: Notification) {
         notch.start()
-        updater.start()
+        // The open source version does not update itself, so the updater is never started.
     }
 
     func applicationWillTerminate(_ notification: Notification) {
